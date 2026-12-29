@@ -14,6 +14,8 @@ At **Coditas** I work on an enterprise AI assistant that 3,000+ people use every
 - **[Algorithms practice](https://github.com/Adidimble/neetcode-submissions)**: 39 NeetCode problems worked on so far.
 <!-- live:end -->
 
+<sub>This section updates itself every day with a small [GitHub Action](.github/workflows/update.yml).</sub>
+
 ### 🧰 What I work with
 
 - **AI:** LangGraph, LangChain, MCP, RAG, Azure AI Search, Langfuse
