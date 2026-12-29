@@ -22,9 +22,12 @@ At **Coditas** I work on an enterprise AI assistant that 3,000+ people use every
 - **Backend:** Python, FastAPI, Django, PostgreSQL, Redis, RabbitMQ
 - **Cloud:** Azure, AWS, Databricks, Docker
 
+### 🏅 Certification
+
+- **[Claude Certified Architect, Foundations](https://www.credly.com/badges/a18f279c-e8e5-488e-b5bc-4025931bafbb/public_url)**, Anthropic, December 2026
+
 ### 📫 Find me
 
 - [LinkedIn](https://linkedin.com/in/adityadimble)
-- [Claude Certified Architect, Foundations](https://www.credly.com/badges/a18f279c-e8e5-488e-b5bc-4025931bafbb/public_url)
 
 <img src="https://komarev.com/ghpvc/?username=Adidimble&label=Profile%20views&color=0f766e&style=flat" alt="Profile views">
