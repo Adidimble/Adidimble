@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Aditya Dimble, GenAI and Backend Engineer">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.role{fill:#9da7b3;font-size:21px}.name{font-size:44px;font-weight:700}
+.p{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:18px;fill:#5eead4;opacity:0;animation:show 12s infinite}
+.p2{animation-delay:4s}.p3{animation-delay:8s}
+@keyframes show{0%{opacity:0;transform:translateY(6px)}4%,29%{opacity:1;transform:none}33%,100%{opacity:0}}
+.edge{stroke:#3d4653;stroke-width:2;fill:none}.flow{stroke:#5eead4;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-dasharray:14 130;animation:flow 3s linear infinite}
+@keyframes flow{from{stroke-dashoffset:144}to{stroke-dashoffset:0}}
+.node{fill:#161d27;stroke:#4b5665;stroke-width:1.5}.core{stroke:#5eead4;stroke-width:2}
+.l{font-size:14px;text-anchor:middle;fill:#c9d1d9}
+@media (prefers-reduced-motion:reduce){.p,.flow{animation:none}.p1{opacity:1}.flow{opacity:0}}
+</style>
+<rect x="1" y="1" width="838" height="218" rx="14" fill="#0d131b" stroke="#2b3440"/>
+<text class="name" x="40" y="84">Aditya Dimble</text>
+<text class="role" x="40" y="120">GenAI &amp; Backend Engineer</text>
+<text class="p p1" x="40" y="168">&gt; agents that use real tools</text>
+<text class="p p2" x="40" y="168">&gt; answers grounded in documents</text>
+<text class="p p3" x="40" y="168">&gt; backends that hold under load</text>
+<path class="edge" d="M500 110H600M650 95L730 50M655 110H730M650 125L730 170"/>
+<path class="flow" d="M500 110H600"/><path class="flow" style="animation-delay:.6s" d="M650 95L730 50"/><path class="flow" style="animation-delay:1.2s" d="M655 110H730"/><path class="flow" style="animation-delay:1.8s" d="M650 125L730 170"/>
+<rect class="node" x="446" y="92" width="64" height="36" rx="8"/><text class="l" x="478" y="115">user</text>
+<circle class="node core" cx="628" cy="110" r="34"/><text class="l" x="628" y="115">agent</text>
+<rect class="node" x="726" y="32" width="80" height="36" rx="8"/><text class="l" x="766" y="55">RAG</text>
+<rect class="node" x="726" y="92" width="80" height="36" rx="8"/><text class="l" x="766" y="115">MCP</text>
+<rect class="node" x="726" y="152" width="80" height="36" rx="8"/><text class="l" x="766" y="175">SQL</text>
+</svg>
