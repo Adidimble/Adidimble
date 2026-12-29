@@ -7,9 +7,10 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf
 @keyframes show{0%{opacity:0;transform:translateY(6px)}4%,29%{opacity:1;transform:none}33%,100%{opacity:0}}
 .edge{stroke:#3d4653;stroke-width:2;fill:none}
 .flow{stroke:#5eead4;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-dasharray:20 300;stroke-dashoffset:24;animation:4s linear infinite}
-.ask{animation-name:ask}.call{animation-name:call}
+.ask{animation-name:ask}.rag{animation:rag 48s linear infinite}.mcp{animation:mcp 48s linear infinite}
 @keyframes ask{0%{stroke-dashoffset:24}30%,100%{stroke-dashoffset:-104}}
-@keyframes call{0%,42%{stroke-dashoffset:24}72%,100%{stroke-dashoffset:-104}}
+@keyframes rag{0%{stroke-dashoffset:24}3.500%{stroke-dashoffset:24}6.000%{stroke-dashoffset:-104}6.001%{stroke-dashoffset:24}28.500%{stroke-dashoffset:24}31.000%{stroke-dashoffset:-104}31.001%{stroke-dashoffset:24}45.167%{stroke-dashoffset:24}47.667%{stroke-dashoffset:-104}47.668%{stroke-dashoffset:24}53.500%{stroke-dashoffset:24}56.000%{stroke-dashoffset:-104}56.001%{stroke-dashoffset:24}61.833%{stroke-dashoffset:24}64.333%{stroke-dashoffset:-104}64.334%{stroke-dashoffset:24}86.833%{stroke-dashoffset:24}89.333%{stroke-dashoffset:-104}89.334%{stroke-dashoffset:24}100%{stroke-dashoffset:24}}
+@keyframes mcp{0%{stroke-dashoffset:24}11.833%{stroke-dashoffset:24}14.333%{stroke-dashoffset:-104}14.334%{stroke-dashoffset:24}20.167%{stroke-dashoffset:24}22.667%{stroke-dashoffset:-104}22.668%{stroke-dashoffset:24}36.833%{stroke-dashoffset:24}39.333%{stroke-dashoffset:-104}39.334%{stroke-dashoffset:24}70.167%{stroke-dashoffset:24}72.667%{stroke-dashoffset:-104}72.668%{stroke-dashoffset:24}78.500%{stroke-dashoffset:24}81.000%{stroke-dashoffset:-104}81.001%{stroke-dashoffset:24}95.167%{stroke-dashoffset:24}97.667%{stroke-dashoffset:-104}97.668%{stroke-dashoffset:24}100%{stroke-dashoffset:24}}
 .think{fill:#5eead4;opacity:0;animation:think 4s linear infinite}
 @keyframes think{0%,28%{opacity:0}35%{opacity:.3}44%,100%{opacity:0}}
 .node{fill:#161d27;stroke:#4b5665;stroke-width:1.5}.core{stroke:#5eead4;stroke-width:2}
@@ -25,8 +26,8 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf
 <text class="p p3" x="40" y="168">&gt; backends that hold under load</text>
 <path class="edge" d="M500 110H568M632.7 95.4L690 68M632.7 124.6L690 152"/>
 <path class="flow ask" pathLength="100" d="M500 110H568"/>
-<path class="flow call" pathLength="100" d="M632.7 95.4L690 68"/>
-<path class="flow call" pathLength="100" d="M632.7 124.6L690 152"/>
+<path class="flow rag" pathLength="100" d="M632.7 95.4L690 68"/>
+<path class="flow mcp" pathLength="100" d="M632.7 124.6L690 152"/>
 <rect class="node" x="436" y="92" width="64" height="36" rx="8"/><text class="l" x="468" y="115">user</text>
 <circle class="node core" cx="602" cy="110" r="34"/><circle class="think" cx="602" cy="110" r="33"/><text class="l" x="602" y="115">agent</text>
 <rect class="node" x="690" y="42" width="110" height="52" rx="8"/><text class="l" x="745" y="64">RAG</text><text class="s" x="745" y="82">documents</text>
