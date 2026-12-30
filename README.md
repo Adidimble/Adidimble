@@ -6,16 +6,6 @@ I'm a software engineer in Pune, India. I build GenAI and backend systems in Pyt
 
 At **Coditas** I work on an enterprise AI assistant that 3,000+ people use every day. My part covers agents, MCP tool calling, document search, single sign-on and data migration.
 
-### 🚀 What I'm building
-
-<!-- live:start -->
-- **[software-factory](https://github.com/Adidimble/software-factory)**: Turns one sentence into a tested, reviewed pull request, using the AI you choose.<br><sub>Latest, 2026-12-27: [Say why an oversized request was refused instead of dropping the…](https://github.com/Adidimble/software-factory/commit/4abcfad333ac619b176cad81fad08177dbe3a7fb)</sub>
-- **[Home-NAS](https://github.com/Adidimble/Home-NAS)**: Self-hosted file storage with user roles and share links, on FastAPI and PostgreSQL.<br><sub>Latest, 2026-06-05: [Added the folder mapping so that the user can also have their own…](https://github.com/Adidimble/Home-NAS/commit/2b624db0dc162dc10e454982c4b7dcbf5e0c0cfb)</sub>
-- **[Algorithms practice](https://github.com/Adidimble/neetcode-submissions)**: 39 NeetCode problems worked on so far.
-<!-- live:end -->
-
-<sub>This section updates itself every day with a small [GitHub Action](.github/workflows/update.yml).</sub>
-
 ### 🌍 Open-source contributions
 
 <!-- contributions:start -->
