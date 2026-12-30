@@ -1,0 +1,27 @@
+{
+  "career-ops-hq/career-ops": {
+    "about": "an open-source AI job search agent",
+    "pull_requests": {
+      "10517": "made the remote/hybrid filter work for Teamtailor job boards",
+      "10558": "corrected misleading scan warnings about ignored settings"
+    }
+  },
+  "StarTrail-org/LEANN": {
+    "about": "a private RAG engine that runs on your own device",
+    "pull_requests": {
+      "683": "made Ollama addresses without a port use the default one"
+    }
+  },
+  "msoedov/agentic_security": {
+    "about": "a security scanner for LLMs and AI agents",
+    "pull_requests": {
+      "855": "added support for OpenAI Responses API replies that are not streamed"
+    }
+  },
+  "docling-project/docling-serve": {
+    "about": "the API service for the Docling document converter",
+    "pull_requests": {
+      "858": "updated the API examples in the docs to the current request format"
+    }
+  }
+}
