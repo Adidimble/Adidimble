@@ -9,9 +9,11 @@ At **Coditas** I work on an enterprise AI assistant that 3,000+ people use every
 ### 🌍 Open-source contributions
 
 <!-- contributions:start -->
-**2 pull requests merged** into open-source projects.
+**3 pull requests merged** across 2 open-source projects.
 
 <a href="https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+is%3Amerged+author%3AAdidimble"><img src="assets/contributions/career-ops-hq-career-ops.svg" width="100%" alt="career-ops-hq/career-ops, Open-source AI job search agent. Merged: #10517 Made the remote/hybrid filter work for Teamtailor job boards; #10558 Corrected misleading scan warnings about ignored settings"></a>
+
+<a href="https://github.com/msoedov/agentic_security/pulls?q=is%3Apr+is%3Amerged+author%3AAdidimble"><img src="assets/contributions/msoedov-agentic_security.svg" width="100%" alt="msoedov/agentic_security, Security scanner for LLMs and AI agents. Merged: #855 Added support for OpenAI Responses API replies that are not streamed"></a>
 <!-- contributions:end -->
 
 ### 🧰 What I work with
