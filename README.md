@@ -18,8 +18,10 @@ At **Coditas** I work on an enterprise AI assistant that 3,000+ people use every
 
 ### 🌍 Open-source contributions
 
-- **[career-ops](https://github.com/career-ops-hq/career-ops)**: made the remote/hybrid filter work for Teamtailor job boards ([#10517](https://github.com/career-ops-hq/career-ops/pull/10517))
-- **[career-ops](https://github.com/career-ops-hq/career-ops)**: corrected misleading scan warnings about ignored settings ([#10558](https://github.com/career-ops-hq/career-ops/pull/10558))
+**2 pull requests merged into [career-ops](https://github.com/career-ops-hq/career-ops)**, an open-source AI job search agent with **90,000+ stars** <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&color=0f766e&label=Stars" alt="career-ops star count" align="center"></a>
+
+- **[#10517](https://github.com/career-ops-hq/career-ops/pull/10517)**: made the remote/hybrid filter work for Teamtailor job boards
+- **[#10558](https://github.com/career-ops-hq/career-ops/pull/10558)**: corrected misleading scan warnings about ignored settings
 
 ### 🧰 What I work with
 
