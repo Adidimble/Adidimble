@@ -19,10 +19,9 @@ At **Coditas** I work on an enterprise AI assistant that 3,000+ people use every
 ### 🌍 Open-source contributions
 
 <!-- contributions:start -->
-**2 pull requests merged into [career-ops](https://github.com/career-ops-hq/career-ops)**, an open-source AI job search agent with **91,000+ stars** <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&color=0f766e&label=Stars" alt="career-ops star count" align="center"></a>
+**2 pull requests merged** into open-source projects.
 
-- **[#10517](https://github.com/career-ops-hq/career-ops/pull/10517)**: made the remote/hybrid filter work for Teamtailor job boards
-- **[#10558](https://github.com/career-ops-hq/career-ops/pull/10558)**: corrected misleading scan warnings about ignored settings
+<a href="https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+is%3Amerged+author%3AAdidimble"><img src="assets/contributions/career-ops-hq-career-ops.svg" width="100%" alt="career-ops-hq/career-ops, Open-source AI job search agent. Merged: #10517 Made the remote/hybrid filter work for Teamtailor job boards; #10558 Corrected misleading scan warnings about ignored settings"></a>
 <!-- contributions:end -->
 
 ### 🧰 What I work with

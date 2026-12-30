@@ -38,5 +38,5 @@ if __name__ == "__main__":
     # Any failed request raises before the write, so the README keeps its last good version.
     live = "\n".join([project(*p) for p in PROJECTS] + [practice()])
     text = render(README.read_text(encoding="utf-8"), "live", live)
-    text = render(text, "contributions", contributions())
+    text = render(text, "contributions", contributions(USER))
     README.write_text(text, encoding="utf-8", newline="\n")
