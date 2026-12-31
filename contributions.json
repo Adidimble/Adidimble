@@ -27,7 +27,7 @@
   "mnemosyne-oss/mnemosyne": {
     "about": "Zero-cloud AI memory, backed by SQLite",
     "pull_requests": {
-      "1622": "Replaced a confusing Windows restore failure with clear next steps"
+      "1622": "Added a fail-fast guard for SQLite lock conflicts in Windows restores"
     }
   }
 }

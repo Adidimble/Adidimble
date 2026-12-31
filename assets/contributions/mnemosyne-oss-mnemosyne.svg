@@ -12,5 +12,5 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf
 <text class="stars" x="800" y="50">3.9k</text><text class="label" x="800" y="72">GitHub stars</text>
 <path d="M40 92H800" stroke="#2b3440"/>
 <path transform="translate(40 110)" fill="#5eead4" d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/><text class="number" x="66" y="124">#1622</text>
-<text class="text" x="142" y="124">Replaced a confusing Windows restore failure with clear next steps</text>
+<text class="text" x="142" y="124">Added a fail-fast guard for SQLite lock conflicts in Windows restores</text>
 </svg>
