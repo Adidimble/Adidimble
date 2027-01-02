@@ -9,9 +9,11 @@ At **Coditas** I work on an enterprise AI assistant that 3,000+ people use every
 ### 🌍 Open-source contributions
 
 <!-- contributions:start -->
-**4 pull requests merged** across 3 open-source projects.
+**6 pull requests merged** across 4 open-source projects.
 
-<a href="https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+is%3Amerged+author%3AAdidimble"><img src="assets/contributions/career-ops-hq-career-ops.svg" width="100%" alt="career-ops-hq/career-ops, Open-source AI job search agent. Merged: #10517 Made the remote/hybrid filter work for Teamtailor job boards; #10558 Corrected misleading scan warnings about ignored settings"></a>
+<a href="https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+is%3Amerged+author%3AAdidimble"><img src="assets/contributions/career-ops-hq-career-ops.svg" width="100%" alt="career-ops-hq/career-ops, Open-source AI job search agent. Merged: #10517 Made the remote/hybrid filter work for Teamtailor job boards; #10558 Corrected misleading scan warnings about ignored settings; #10597 Documented how AI text watermarks affect generated CVs"></a>
+
+<a href="https://github.com/StarTrail-org/LEANN/pulls?q=is%3Apr+is%3Amerged+author%3AAdidimble"><img src="assets/contributions/StarTrail-org-LEANN.svg" width="100%" alt="StarTrail-org/LEANN, Private RAG engine that runs on your own device. Merged: #683 Fixed OLLAMA_HOST parsing to use the default port when none is given"></a>
 
 <a href="https://github.com/mnemosyne-oss/mnemosyne/pulls?q=is%3Apr+is%3Amerged+author%3AAdidimble"><img src="assets/contributions/mnemosyne-oss-mnemosyne.svg" width="100%" alt="mnemosyne-oss/mnemosyne, Zero-cloud AI memory, backed by SQLite. Merged: #1622 Added a fail-fast guard for SQLite lock conflicts in Windows restores"></a>
 

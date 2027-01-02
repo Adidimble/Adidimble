@@ -3,13 +3,14 @@
     "about": "Open-source AI job search agent",
     "pull_requests": {
       "10517": "Made the remote/hybrid filter work for Teamtailor job boards",
-      "10558": "Corrected misleading scan warnings about ignored settings"
+      "10558": "Corrected misleading scan warnings about ignored settings",
+      "10597": "Documented how AI text watermarks affect generated CVs"
     }
   },
   "StarTrail-org/LEANN": {
     "about": "Private RAG engine that runs on your own device",
     "pull_requests": {
-      "683": "Made Ollama addresses without a port use the default one"
+      "683": "Fixed OLLAMA_HOST parsing to use the default port when none is given"
     }
   },
   "msoedov/agentic_security": {
